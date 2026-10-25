@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "startedAt": "2026-10-25T01:52:44.173Z",
+  "elapsedMs": 16143,
+  "space": "levihsu/OOTDiffusion",
+  "endpoint": "/process_hd",
+  "sizeConditioned": false,
+  "personId": "sample-ootd",
+  "productId": "demo-1",
+  "images": [
+    "/assets/tryon-generated.webp"
+  ],
+  "note": "공개 모델에서 실제 생성한 외관 참고 이미지. 사이즈 조건은 전달하지 않음. 예시 사진의 실측 정보는 알려져 있지 않음."
+}

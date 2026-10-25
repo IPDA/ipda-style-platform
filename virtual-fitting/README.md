@@ -1,19 +1,17 @@
-# Virtual Fitting Module
+# 분석 및 Virtual Try-On 모듈 · Python 구현 예정
 
-This module is responsible for the virtual try-on experiment in the IPDA style platform.
+최종 구조에서는 Python 모듈이 실측 분석과 교체 가능한 VTON 모델/API 어댑터를 제공합니다. 현재 Python 서버 실행 코드는 없으며, 시연은 `frontend/lib/vton.mjs`의 공개 OOTDiffusion 어댑터를 사용합니다.
 
-## MVP flow
+## 현재 경로
 
-1. Receive a user image and a selected garment image from the backend.
-2. Validate image type, size, and required inputs.
-3. Run the selected virtual try-on model or inference pipeline.
-4. Return the generated result image and processing status to the backend.
+- 입력: 인물·의류 이미지, 공개 OOTDiffusion `/process_hd`.
+- 지원: 현재 앱에서 상의만 활성화.
+- 출력: 실제 생성 이미지와 요청 경과 시간, 크기 조건 미반영 표시.
+- 신체·의류 실측값과 S/M/L은 이 모델 호출의 생성 조건으로 전달하지 않음.
+- 공개 예시 1건 성공 기록은 `frontend/docs/vton-probe.json`. 성능 평가나 최종 모델 선정 결과가 아님.
 
-## Implementation notes
+## 후속 후보 비교
 
-- Start with offline image upload and result display; real-time webcam operation is a later enhancement.
-- Evaluate model availability, hardware requirements, image quality, and license before selecting an implementation.
-- Keep model inference isolated from the web API so it can be replaced without changing the frontend contract.
-- Do not commit user photos, generated results, model weights, secrets, or local environment files.
+정은 자료의 CatVTON, IDM-VTON, OOTDiffusion, FASHN 등의 후보를 입력 규격, 지원 의류, 인물/의상 보존, 처리 시간과 실패, 실행 자원, 이용 조건, 사진 보관 정책으로 비교합니다. 문서의 별점은 객관적인 평가 성능으로 취급하지 않습니다. 실시간 웹캠/영상 피팅은 후속 확장입니다.
 
-The model and API contract will be finalized after a feasibility test.
+실사용 인물 사진·생성 결과·토큰·모델 가중치를 커밋하지 않습니다. 프로젝트에 포함된 예제 이미지는 출처가 기록된 공개 연구 데모 입력과 그 입력으로 생성한 시연 예시입니다.

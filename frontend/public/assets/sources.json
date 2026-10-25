@@ -1,0 +1,48 @@
+{
+  "retrievedAt": "2026-10-25T01:48:06.641Z",
+  "note": "Official public research demo input examples. Body and garment measurements in this prototype are separate synthetic demonstration data, not measurements of these images.",
+  "assets": [
+    {
+      "file": "person-ootd.png",
+      "source": "https://huggingface.co/spaces/levihsu/OOTDiffusion",
+      "sourceImageUrl": "https://levihsu-ootdiffusion.hf.space/gradio_api/file=/tmp/gradio/5778258a30aa9ff4e687ed8cded21b08f4fedf53fa7aebd37accb1d1b2337a4c/model_1.png",
+      "role": "official-person-example",
+      "bytes": 712255
+    },
+    {
+      "file": "garment-1.jpg",
+      "source": "https://huggingface.co/spaces/levihsu/OOTDiffusion",
+      "sourceImageUrl": "https://levihsu-ootdiffusion.hf.space/gradio_api/file=/tmp/gradio/ee59f5cb96ff69c843da4cff44e611528d3e4ad902eafa9a8bb92af20a7c80c0/03244_00.jpg",
+      "role": "official-garment-example",
+      "bytes": 88709
+    },
+    {
+      "file": "garment-2.jpg",
+      "source": "https://huggingface.co/spaces/levihsu/OOTDiffusion",
+      "sourceImageUrl": "https://levihsu-ootdiffusion.hf.space/gradio_api/file=/tmp/gradio/21d13b28050a86487ffcf9011cd381c0a918135f5a5c33fe4b2daa025fff2583/00126_00.jpg",
+      "role": "official-garment-example",
+      "bytes": 71051
+    },
+    {
+      "file": "garment-3.jpg",
+      "source": "https://huggingface.co/spaces/levihsu/OOTDiffusion",
+      "sourceImageUrl": "https://levihsu-ootdiffusion.hf.space/gradio_api/file=/tmp/gradio/0e3a725ab3e4c5b91da7d23336d9413497ffc122c25ebb75a86eb9fd69ab21da/03032_00.jpg",
+      "role": "official-garment-example",
+      "bytes": 84143
+    },
+    {
+      "file": "person-idm.jpg",
+      "source": "https://huggingface.co/spaces/yisol/IDM-VTON",
+      "sourceImageUrl": "https://yisol-idm-vton.hf.space/file=/tmp/gradio/96741724e32388a6ef1ec541f0d3ae37ccac11f8/00034_00.jpg",
+      "role": "official-person-example",
+      "bytes": 77822
+    },
+    {
+      "file": "garment-idm.jpg",
+      "source": "https://huggingface.co/spaces/yisol/IDM-VTON",
+      "sourceImageUrl": "https://yisol-idm-vton.hf.space/file=/tmp/gradio/b1dc13cbbad31c37433bcbb7f85c4af4a044dd4f/04469_00.jpg",
+      "role": "official-garment-example",
+      "bytes": 149479
+    }
+  ]
+}
